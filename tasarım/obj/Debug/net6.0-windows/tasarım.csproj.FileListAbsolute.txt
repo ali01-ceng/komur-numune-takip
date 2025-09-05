@@ -1,0 +1,135 @@
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.exe
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.deps.json
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.runtimeconfig.json
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Form1.resources
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Properties.Resources.resources
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.GenerateResource.cache
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfoInputs.cache
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfo.cs
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.CoreCompileInputs.cache
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\refint\tasarım.dll
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.genruntimeconfig.cache
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\ref\tasarım.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.AssemblyReference.cache
+C:\Users\mm\source\repos\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.Up2Date
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\zxing.dll
+C:\Users\mm\source\repos\tasarım\tasarım\bin\Debug\net6.0-windows\Zen.Barcode.Core.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.exe
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.deps.json
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.runtimeconfig.json
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\Zen.Barcode.Core.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\zxing.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.AssemblyReference.cache
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Form1.resources
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Properties.Resources.resources
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.GenerateResource.cache
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfoInputs.cache
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfo.cs
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.CoreCompileInputs.cache
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.Up2Date
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\refint\tasarım.dll
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.genruntimeconfig.cache
+C:\Users\mm\Desktop\önemli\tasarım\tasarım\obj\Debug\net6.0-windows\ref\tasarım.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.AssemblyReference.cache
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Form1.resources
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Properties.Resources.resources
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.GenerateResource.cache
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfoInputs.cache
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfo.cs
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.CoreCompileInputs.cache
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\refint\tasarım.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.exe
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.deps.json
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.runtimeconfig.json
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\Zen.Barcode.Core.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\zxing.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.Up2Date
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.genruntimeconfig.cache
+C:\Users\mm\Desktop\kullanılacak yedek\tasarım\tasarım\obj\Debug\net6.0-windows\ref\tasarım.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.exe
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.deps.json
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.runtimeconfig.json
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\Zen.Barcode.Core.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\zxing.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.AssemblyReference.cache
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Form1.resources
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Properties.Resources.resources
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.GenerateResource.cache
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfoInputs.cache
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfo.cs
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.CoreCompileInputs.cache
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.Up2Date
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\refint\tasarım.dll
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.genruntimeconfig.cache
+C:\Users\mm\Desktop\STAJ\YAPILAN\kömür numune takip\AŞAMA\finally\tasarım\tasarım\obj\Debug\net6.0-windows\ref\tasarım.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.exe
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.deps.json
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.runtimeconfig.json
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\Zen.Barcode.Core.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\zxing.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.AssemblyReference.cache
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Form1.resources
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.Properties.Resources.resources
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.GenerateResource.cache
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfoInputs.cache
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.AssemblyInfo.cs
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.CoreCompileInputs.cache
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.csproj.Up2Date
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\refint\tasarım.dll
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.pdb
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\tasarım.genruntimeconfig.cache
+C:\Users\mm\Desktop\-STAJ1-\kömür\tasarım\tasarım\obj\Debug\net6.0-windows\ref\tasarım.dll
